@@ -28,8 +28,8 @@ Track the latest versions of github actions, helm charts, terraform providers, a
 | [google-github-actions/setup-gcloud](https://github.com/google-github-actions/setup-gcloud/releases/tag/v3.0.1) | **v3** | [v3.0.1](https://github.com/google-github-actions/setup-gcloud/releases/tag/v3.0.1) | 2025-08-28 |
 | [googleapis/release-please-action](https://github.com/googleapis/release-please-action/releases/tag/v5.0.0) | **v5** | [v5.0.0](https://github.com/googleapis/release-please-action/releases/tag/v5.0.0) | 2026-04-22 |
 | [hashicorp/setup-terraform](https://github.com/hashicorp/setup-terraform/releases/tag/v4.0.1) | **v4** | [v4.0.1](https://github.com/hashicorp/setup-terraform/releases/tag/v4.0.1) | 2026-05-12 |
-| [jdx/mise-action](https://github.com/jdx/mise-action/releases/tag/v5.3.0) | **v5** | [v5.3.0](https://github.com/jdx/mise-action/releases/tag/v5.3.0) | 2026-11-21 |
-| [jdx/aube-action](https://github.com/jdx/aube-action/releases/tag/v1.1.2) | **v1** | [v1.1.2](https://github.com/jdx/aube-action/releases/tag/v1.1.2) | 2026-11-06 |
+| [jdx/mise-action](https://github.com/jdx/mise-action/releases/tag/v5.4.0) | **v5** | [v5.4.0](https://github.com/jdx/mise-action/releases/tag/v5.4.0) | 2026-11-28 |
+| [jdx/aube-action](https://github.com/jdx/aube-action/releases/tag/v1.1.3) | **v1** | [v1.1.3](https://github.com/jdx/aube-action/releases/tag/v1.1.3) | 2026-11-28 |
 | [slackapi/slack-github-action](https://github.com/slackapi/slack-github-action/releases/tag/v4.1.0) | **v4** | [v4.1.0](https://github.com/slackapi/slack-github-action/releases/tag/v4.1.0) | 2026-11-20 |
 | [tailscale/github-action](https://github.com/tailscale/github-action/releases/tag/v4.4.0) | **v4** | [v4.4.0](https://github.com/tailscale/github-action/releases/tag/v4.4.0) | 2026-10-29 |
 | [erlef/setup-beam](https://github.com/erlef/setup-beam/releases/tag/v1.24.1) | **v1** | [v1.24.1](https://github.com/erlef/setup-beam/releases/tag/v1.24.1) | 2026-06-28 |
@@ -58,7 +58,7 @@ Track the latest versions of github actions, helm charts, terraform providers, a
 | Dependency | Major | Latest | Released |
 |---|---:|---:|---:|
 | [hashicorp/google](https://registry.terraform.io/providers/hashicorp/google/latest) | **8** | [8.12.0](https://registry.terraform.io/providers/hashicorp/google/latest) | — |
-| [hashicorp/kubernetes](https://registry.terraform.io/providers/hashicorp/kubernetes/latest) | **3** | [3.5.0](https://registry.terraform.io/providers/hashicorp/kubernetes/latest) | — |
+| [hashicorp/kubernetes](https://registry.terraform.io/providers/hashicorp/kubernetes/latest) | **3** | [3.6.0](https://registry.terraform.io/providers/hashicorp/kubernetes/latest) | — |
 | [grafana/grafana](https://registry.terraform.io/providers/grafana/grafana/latest) | **4** | [4.55.0](https://registry.terraform.io/providers/grafana/grafana/latest) | — |
 
 <!-- dependency-tracker:end -->
