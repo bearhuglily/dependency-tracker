@@ -35,7 +35,7 @@ Track the latest versions of github actions, helm charts, terraform providers, a
 | [erlef/setup-beam](https://github.com/erlef/setup-beam/releases/tag/v1.24.1) | **v1** | [v1.24.1](https://github.com/erlef/setup-beam/releases/tag/v1.24.1) | 2026-06-28 |
 | [bufbuild/buf-setup-action](https://github.com/bufbuild/buf-setup-action/releases/tag/v1.50.0) | **v1** | [v1.50.0](https://github.com/bufbuild/buf-setup-action/releases/tag/v1.50.0) | 2025-01-17 |
 | [bufbuild/buf-action](https://github.com/bufbuild/buf-action/releases/tag/v1.7.0) | **v1** | [v1.7.0](https://github.com/bufbuild/buf-action/releases/tag/v1.7.0) | 2026-11-03 |
-| [astral-sh/setup-uv](https://github.com/astral-sh/setup-uv/releases/tag/v10.4.1) | **v10** | [v10.4.1](https://github.com/astral-sh/setup-uv/releases/tag/v10.4.1) | 2026-12-01 |
+| [astral-sh/setup-uv](https://github.com/astral-sh/setup-uv/releases/tag/v10.4.2) | **v10** | [v10.4.2](https://github.com/astral-sh/setup-uv/releases/tag/v10.4.2) | 2026-12-03 |
 | [aquasecurity/setup-trivy](https://github.com/aquasecurity/setup-trivy/releases/tag/v0.3.1) | **v0** | [v0.3.1](https://github.com/aquasecurity/setup-trivy/releases/tag/v0.3.1) | 2026-06-03 |
 | [mcr.microsoft.com/playwright](#) | **—** | [Error](#) | — |
 | [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action/releases/tag/v1) | **v1** | [v1](https://github.com/anthropics/claude-code-action/releases/tag/v1) | 2025-08-26 |
