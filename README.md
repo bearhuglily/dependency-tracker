@@ -29,7 +29,7 @@ Track the latest versions of github actions, helm charts, terraform providers, a
 | [googleapis/release-please-action](https://github.com/googleapis/release-please-action/releases/tag/v5.0.0) | **v5** | [v5.0.0](https://github.com/googleapis/release-please-action/releases/tag/v5.0.0) | 2026-04-22 |
 | [hashicorp/setup-terraform](https://github.com/hashicorp/setup-terraform/releases/tag/v4.0.1) | **v4** | [v4.0.1](https://github.com/hashicorp/setup-terraform/releases/tag/v4.0.1) | 2026-05-12 |
 | [jdx/mise-action](https://github.com/jdx/mise-action/releases/tag/v5.5.0) | **v5** | [v5.5.0](https://github.com/jdx/mise-action/releases/tag/v5.5.0) | 2026-12-01 |
-| [jdx/aube-action](https://github.com/jdx/aube-action/releases/tag/v1.1.3) | **v1** | [v1.1.3](https://github.com/jdx/aube-action/releases/tag/v1.1.3) | 2026-11-28 |
+| [jdx/aube-action](https://github.com/jdx/aube-action/releases/tag/v1.1.4) | **v1** | [v1.1.4](https://github.com/jdx/aube-action/releases/tag/v1.1.4) | 2026-12-04 |
 | [slackapi/slack-github-action](https://github.com/slackapi/slack-github-action/releases/tag/v4.1.0) | **v4** | [v4.1.0](https://github.com/slackapi/slack-github-action/releases/tag/v4.1.0) | 2026-11-20 |
 | [tailscale/github-action](https://github.com/tailscale/github-action/releases/tag/v4.4.0) | **v4** | [v4.4.0](https://github.com/tailscale/github-action/releases/tag/v4.4.0) | 2026-10-29 |
 | [erlef/setup-beam](https://github.com/erlef/setup-beam/releases/tag/v1.24.1) | **v1** | [v1.24.1](https://github.com/erlef/setup-beam/releases/tag/v1.24.1) | 2026-06-28 |
@@ -39,7 +39,7 @@ Track the latest versions of github actions, helm charts, terraform providers, a
 | [aquasecurity/setup-trivy](https://github.com/aquasecurity/setup-trivy/releases/tag/v0.3.1) | **v0** | [v0.3.1](https://github.com/aquasecurity/setup-trivy/releases/tag/v0.3.1) | 2026-06-03 |
 | [mcr.microsoft.com/playwright](#) | **—** | [Error](#) | — |
 | [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action/releases/tag/v1) | **v1** | [v1](https://github.com/anthropics/claude-code-action/releases/tag/v1) | 2025-08-26 |
-| [devhub-tools/coverbot-action](https://github.com/devhub-tools/coverbot-action/releases/tag/v1) | **v1** | [v1](https://github.com/devhub-tools/coverbot-action/releases/tag/v1) | 2024-10-12 |
+| [devhub-tools/coverbot-action](https://github.com/devhub-tools/coverbot-action/releases/tag/v3.2.0) | **v3** | [v3.2.0](https://github.com/devhub-tools/coverbot-action/releases/tag/v3.2.0) | 2026-12-05 |
 | [devhub-tools/querydesk-setup-action](https://github.com/devhub-tools/querydesk-setup-action/releases/tag/v1) | **v1** | [v1](https://github.com/devhub-tools/querydesk-setup-action/releases/tag/v1) | 2024-11-05 |
 | [devhub-tools/querydesk-remove-action](https://github.com/devhub-tools/querydesk-remove-action/releases/tag/v1) | **v1** | [v1](https://github.com/devhub-tools/querydesk-remove-action/releases/tag/v1) | 2024-11-05 |
 | [oven-sh/setup-bun](https://github.com/oven-sh/setup-bun/releases/tag/v2.2.0) | **v2** | [v2.2.0](https://github.com/oven-sh/setup-bun/releases/tag/v2.2.0) | 2026-03-14 |
