@@ -28,7 +28,7 @@ Track the latest versions of github actions, helm charts, terraform providers, a
 | [google-github-actions/setup-gcloud](https://github.com/google-github-actions/setup-gcloud/releases/tag/v3.0.1) | **v3** | [v3.0.1](https://github.com/google-github-actions/setup-gcloud/releases/tag/v3.0.1) | 2025-08-28 |
 | [googleapis/release-please-action](https://github.com/googleapis/release-please-action/releases/tag/v5.0.2) | **v5** | [v5.0.2](https://github.com/googleapis/release-please-action/releases/tag/v5.0.2) | 2026-12-09 |
 | [hashicorp/setup-terraform](https://github.com/hashicorp/setup-terraform/releases/tag/v4.0.1) | **v4** | [v4.0.1](https://github.com/hashicorp/setup-terraform/releases/tag/v4.0.1) | 2026-05-12 |
-| [jdx/mise-action](https://github.com/jdx/mise-action/releases/tag/v5.6.0) | **v5** | [v5.6.0](https://github.com/jdx/mise-action/releases/tag/v5.6.0) | 2026-12-07 |
+| [jdx/mise-action](https://github.com/jdx/mise-action/releases/tag/v5.6.1) | **v5** | [v5.6.1](https://github.com/jdx/mise-action/releases/tag/v5.6.1) | 2026-12-14 |
 | [jdx/aube-action](https://github.com/jdx/aube-action/releases/tag/v1.1.4) | **v1** | [v1.1.4](https://github.com/jdx/aube-action/releases/tag/v1.1.4) | 2026-12-04 |
 | [slackapi/slack-github-action](https://github.com/slackapi/slack-github-action/releases/tag/v4.1.0) | **v4** | [v4.1.0](https://github.com/slackapi/slack-github-action/releases/tag/v4.1.0) | 2026-11-20 |
 | [tailscale/github-action](https://github.com/tailscale/github-action/releases/tag/v4.4.0) | **v4** | [v4.4.0](https://github.com/tailscale/github-action/releases/tag/v4.4.0) | 2026-10-29 |
@@ -50,7 +50,7 @@ Track the latest versions of github actions, helm charts, terraform providers, a
 
 | Dependency | Major | Latest | Released |
 |---|---:|---:|---:|
-| [argo-cd](https://argoproj.github.io/argo-helm) | **10** | [10.20.9](https://argoproj.github.io/argo-helm) | 2026-12-10 |
+| [argo-cd](https://argoproj.github.io/argo-helm) | **10** | [10.20.11](https://argoproj.github.io/argo-helm) | 2026-12-14 |
 | [external-secrets](https://charts.external-secrets.io) | **2** | [2.15.0](https://charts.external-secrets.io) | 2026-11-10 |
 
 ## Terraform Providers
