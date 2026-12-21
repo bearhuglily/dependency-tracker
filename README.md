@@ -29,7 +29,7 @@ Track the latest versions of github actions, helm charts, terraform providers, a
 | [googleapis/release-please-action](https://github.com/googleapis/release-please-action/releases/tag/v5.0.4) | **v5** | [v5.0.4](https://github.com/googleapis/release-please-action/releases/tag/v5.0.4) | 2026-12-18 |
 | [hashicorp/setup-terraform](https://github.com/hashicorp/setup-terraform/releases/tag/v4.0.1) | **v4** | [v4.0.1](https://github.com/hashicorp/setup-terraform/releases/tag/v4.0.1) | 2026-05-12 |
 | [jdx/mise-action](https://github.com/jdx/mise-action/releases/tag/v5.6.2) | **v5** | [v5.6.2](https://github.com/jdx/mise-action/releases/tag/v5.6.2) | 2026-12-16 |
-| [jdx/aube-action](https://github.com/jdx/aube-action/releases/tag/v1.2.0) | **v1** | [v1.2.0](https://github.com/jdx/aube-action/releases/tag/v1.2.0) | 2026-12-18 |
+| [jdx/aube-action](https://github.com/jdx/aube-action/releases/tag/v1.2.1) | **v1** | [v1.2.1](https://github.com/jdx/aube-action/releases/tag/v1.2.1) | 2026-12-20 |
 | [slackapi/slack-github-action](https://github.com/slackapi/slack-github-action/releases/tag/v4.1.0) | **v4** | [v4.1.0](https://github.com/slackapi/slack-github-action/releases/tag/v4.1.0) | 2026-11-20 |
 | [tailscale/github-action](https://github.com/tailscale/github-action/releases/tag/v4.4.0) | **v4** | [v4.4.0](https://github.com/tailscale/github-action/releases/tag/v4.4.0) | 2026-10-29 |
 | [erlef/setup-beam](https://github.com/erlef/setup-beam/releases/tag/v1.24.1) | **v1** | [v1.24.1](https://github.com/erlef/setup-beam/releases/tag/v1.24.1) | 2026-06-28 |
