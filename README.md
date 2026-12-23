@@ -50,7 +50,7 @@ Track the latest versions of github actions, helm charts, terraform providers, a
 
 | Dependency | Major | Latest | Released |
 |---|---:|---:|---:|
-| [argo-cd](https://argoproj.github.io/argo-helm) | **10** | [10.20.12](https://argoproj.github.io/argo-helm) | 2026-12-14 |
+| [argo-cd](https://argoproj.github.io/argo-helm) | **10** | [10.20.13](https://argoproj.github.io/argo-helm) | 2026-12-22 |
 | [external-secrets](https://charts.external-secrets.io) | **3** | [3.0.0](https://charts.external-secrets.io) | 2026-12-18 |
 
 ## Terraform Providers
